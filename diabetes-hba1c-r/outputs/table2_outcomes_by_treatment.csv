@@ -1,0 +1,5 @@
+treatment,n,pct_of_patients,mean_age,mean_baseline,mean_6m,mean_change,n_at_target,pct_at_target
+Lifestyle,7,14,39.3,9.63,9.11,-0.51,1,14.3
+Oral,24,48,51.4,9,7.94,-1.05,8,33.3
+Insulin,8,16,50,8.4,7.08,-1.32,7,87.5
+Combined,11,22,54.4,8.76,7.68,-1.08,2,18.2

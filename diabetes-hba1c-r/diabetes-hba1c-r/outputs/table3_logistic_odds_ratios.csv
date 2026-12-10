@@ -1,0 +1,5 @@
+term,OR,2.5 %,97.5 %
+hba1c_baseline,0.06,0.01,0.36
+age,1,0.92,1.08
+sexMale,1.73,0.13,22.5
+duration_years,0.92,0.75,1.12
