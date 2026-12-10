@@ -83,4 +83,4 @@ R, tidyverse, ggplot2, data cleaning, descriptive and inferential statistics,
 reproducible analysis, clear reporting of limitations.
 
 ## Author
-[Your name], Medical Laboratory Scientist, Nairobi, Kenya
+[Masheti Leah Achitsa], Medical Laboratory Scientist, Nairobi, Kenya
